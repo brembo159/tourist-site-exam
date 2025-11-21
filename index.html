@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Tourist Spot Showcase | Exam</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>🌏 Explore Amazing Tourist Destinations</h1>
+        <p>A static website built with HTML, CSS, and JavaScript.</p>
+    </header>
+
+    <main class="container">
+        
+        <section class="spot-card" id="spot-1">
+            <h2>The Himalayas</h2>
+            <img src="https://via.placeholder.com/400x250?text=Himalayas+Image" alt="Snowy mountains">
+            <p>The world's highest mountains, known for trekking, spiritual retreats, and breathtaking views.</p>
+            
+            <div class="details hidden" id="details-1">
+                <p><strong>Fact:</strong> Mount Everest, the highest peak, is part of this range.</p>
+            </div>
+            <button class="toggle-btn" data-spot="1">Toggle Details</button>
+        </section>
+
+        <section class="spot-card" id="spot-2">
+            <h2>Great Barrier Reef</h2>
+            <img src="https://via.placeholder.com/400x250?text=Reef+Image" alt="Coral reef with fish">
+            <p>The world's largest coral reef system, home to a diverse array of marine life off the coast of Australia.</p>
+            
+            <div class="details hidden" id="details-2">
+                <p><strong>Fact:</strong> It can be seen from outer space!</p>
+            </div>
+            <button class="toggle-btn" data-spot="2">Toggle Details</button>
+        </section>
+
+        <section class="spot-card" id="spot-3">
+            <h2>Amazon Rainforest</h2>
+            <img src="https://via.placeholder.com/400x250?text=Amazon+Image" alt="Lush rainforest canopy">
+            <p>The largest rainforest in the world, covering several South American countries and vital for global oxygen.</p>
+            
+            <div class="details hidden" id="details-3">
+                <p><strong>Fact:</strong> The Amazon River is the largest river by discharge volume.</p>
+            </div>
+            <button class="toggle-btn" data-spot="3">Toggle Details</button>
+        </section>
+    </main>
+
+    <script src="script.js" defer></script>
+</body>
+</html>
